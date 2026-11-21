@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="fonts/fonts.css">
+<title>PinkSister Club Certificate</title>
+<style>
+:root{--paper:#ffffff;--rose:#e8467c;--rose-soft:#ffd6e2;--sky:#3f8fd9;--ink:#3a1830;--soft:#6f4a62;--ground:#f6e9ee;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--ink);font-family:"Literata",Georgia,serif;padding:24px 16px}
+.back{display:block;max-width:8.5in;margin:0 auto 14px;font-family:"Baloo 2",system-ui,sans-serif;font-weight:700;color:var(--rose)}
+.sheet{background:var(--paper);max-width:8.5in;margin:0 auto;aspect-ratio:8.5/11;padding:.45in;box-shadow:0 10px 30px -12px rgba(58,24,48,.35)}
+.frame{height:100%;border:6px solid var(--rose);border-radius:28px;outline:2px dashed var(--sky);outline-offset:-16px;padding:.5in .55in;display:flex;flex-direction:column;align-items:center;text-align:center;gap:.16in}
+.top{font-family:"Baloo 2",system-ui,sans-serif;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);font-size:13pt}
+h1{margin:0;font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;font-size:40pt;line-height:1;color:var(--rose)}
+.sub{font-style:italic;font-size:15pt;color:var(--soft)}
+.line{width:85%;border-bottom:2px solid var(--ink);height:.55in}
+.hint{font-size:10pt;color:var(--soft);font-style:italic}
+.loves{font-size:15pt;display:flex;gap:.12in;align-items:flex-end;justify-content:center;flex-wrap:wrap}
+.loves .short{display:inline-block;width:2.4in;border-bottom:2px solid var(--ink);height:.4in}
+.promise{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;font-size:20pt;color:var(--rose);margin-top:.05in}
+.sigs{display:grid;grid-template-columns:1fr 1fr;gap:.4in;width:90%;margin-top:auto}
+.sig{display:grid;gap:4px;font-size:11pt;color:var(--soft)}
+.sig .l{border-bottom:2px solid var(--ink);height:.38in;display:flex;align-items:flex-end;justify-content:center;font-family:"Baloo 2",system-ui,sans-serif;font-weight:700;font-size:15pt;color:var(--ink)}
+.checks{list-style:none;padding:0;margin:.08in 0 0;display:flex;gap:.3in;flex-wrap:wrap;justify-content:center;font-family:"Baloo 2",system-ui,sans-serif;font-weight:600;font-size:12pt}
+.checks li::before{content:"";display:inline-block;width:.2in;height:.2in;border:2px solid var(--ink);border-radius:4px;margin-right:.08in;vertical-align:-3px}
+@page{size:letter;margin:0}
+@media print{body{background:#fff;padding:0}.back{display:none}.sheet{box-shadow:none;max-width:none;width:8.5in;height:11in}}
+@media (max-width:600px){h1{font-size:28pt}.frame{padding:.3in .25in}.sigs{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<a class="back" href="index.html#printables">← Back to the club</a>
+<div class="sheet">
+  <div class="frame">
+    <p class="top">Official membership certificate</p>
+    <h1>The PinkSister Club</h1>
+    <p class="sub">officially and forever welcomes</p>
+    <div class="line" aria-hidden="true"></div>
+    <p class="hint">(write your name in any color pen, obviously)</p>
+    <p class="loves">who loves <span class="short" aria-hidden="true"></span> out loud,</p>
+    <p class="sub">and promises:</p>
+    <p class="promise">Everyone's welcome. Every color.</p>
+    <ul class="checks">
+      <li>I did the handshake</li>
+      <li>I know the secret word</li>
+      <li>I answered the riddle</li>
+    </ul>
+    <div class="sigs">
+      <div class="sig"><span class="l"></span>Date</div>
+      <div class="sig"><span class="l">Fran</span>Witnessed by (all eight tentacles raised)</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
