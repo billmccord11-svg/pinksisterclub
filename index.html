@@ -144,6 +144,12 @@ section{scroll-margin-top:80px}
 .print-card .go{font-family:var(--display);font-weight:700;color:var(--sky)}
 
 /* story */
+.review{padding-block:clamp(40px,6vw,72px);text-align:center}
+.review .wrap{display:grid;gap:14px;justify-items:center}
+.review h2{font-family:var(--display);font-weight:800;font-size:clamp(1.5rem,3.4vw,2.1rem)}
+.review p{max-width:56ch}
+.review .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:6px}
+.review .how{font-size:.95rem;color:var(--ink-soft)}
 .story{padding-block:clamp(48px,7vw,88px);border-top:1px solid var(--line)}
 .story .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:28px}
 .story .cols > div{display:grid;gap:14px;align-content:start}
@@ -338,7 +344,7 @@ footer .wrap{padding-block:28px;display:flex;justify-content:space-between;gap:1
             <p>Out on the water, a tall gray heron stands so still it might be a statue. It's waiting. Rayne has never been good at waiting. By the end of the day he will be.</p>
           </div>
           <div class="actions">
-            <a class="btn btn-pink" href="https://www.amazon.com/dp/B0HVK9VNXJ" target="_blank" rel="noopener">Buy on Amazon</a>
+            <a class="btn btn-pink" href="https://www.amazon.com/dp/B0HVNBMYD9" target="_blank" rel="noopener">Buy on Amazon</a>
             <a class="btn btn-ghost" href="#printables">Free printables</a>
           </div>
         </div>
@@ -373,6 +379,19 @@ footer .wrap{padding-block:28px;display:flex;justify-content:space-between;gap:1
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="review" class="review" aria-labelledby="rv-title">
+    <div class="wrap">
+      <p class="eyebrow">For the grown-ups</p>
+      <h2 id="rv-title">Did your family enjoy the book?</h2>
+      <p>An honest review on Amazon helps other families find it. Even a quick star rating helps. Thank you! Nanny and Papa</p>
+      <div class="links">
+        <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HVKDWDNB" target="_blank" rel="noopener">Review PinkSisters</a>
+        <a class="btn btn-ghost" href="https://www.amazon.com/dp/B0HVNBMYD9" target="_blank" rel="noopener">Review The First Cast</a>
+      </div>
+      <p class="how">On the book's Amazon page, scroll down to the customer reviews and choose "Write a customer review."</p>
     </div>
   </section>
 
